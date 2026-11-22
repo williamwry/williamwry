@@ -1,26 +1,28 @@
-## Hi there 👋
+# Hi there 👋
 
-软件工程方向研究生，关注软件分析与程序理解，以及数据系统与大模型工程实践。
+计算机专业研究生（2028 届），方向是**软件分析与程序理解**——
+具体做函数调用路径分析与路径覆盖测试。
+工程侧做数据系统与大模型应用，作为研究工具与验证平台。
 
----
+## 🔬 研究
 
-### 📦 主要项目
+| 项目 | 状态 | 内容 |
+|---|---|---|
+| **PathKG** | 论文在审 | 知识图谱驱动的函数调用路径生成：可行性规则构建、待挖掘路径约简、最小调用边覆盖 |
 
-| 仓库 | 说明 |
+> 相关代码可应要求提供（code available upon request）。
+
+## 📦 工程
+
+| 项目 | 说明 |
 |---|---|
-| [taxi-realtime-warehouse](https://github.com/William-Practice/taxi-realtime-warehouse) | 出租车 GPS 实时数仓：Flink CDC → Apache Paimon 湖仓 → ADS → WebSocket 实时大屏 |
-| [knowledge-base-rag](https://github.com/William-Practice/knowledge-base-rag) | RAG 知识库问答：Query 重写 → 向量召回 → Rerank 精排 → LLM 生成 → FastAPI 服务 |
-| [llm-dev-course](https://github.com/William-Practice/llm-dev-course) | 大模型开发课程作业：Prompt 工程 · RAG · Agent · MCP · LangGraph · QLoRA 微调全链路实操 |
+| **codebase-rag** | 代码库语义检索：从函数名定位调用链，与 grep / ctags 对照评估召回与准确率 |
+| 实时数仓 | Flink CDC → Paimon → WebSocket 大屏（私有，可联系索取） |
 
-### 🛠 技术栈
+## 🛠 技术栈
 
-| 方向 | 工具 |
-|---|---|
-| **数据系统** | Flink CDC · Apache Paimon · Kafka · Hive · HDFS · MySQL · Redis · WebSocket |
-| **工程** | Python · FastAPI · Chroma · LangGraph · Git / GitHub Actions |
+- **分析**：Python · C · Z3 · 图算法 · 覆盖率采集
+- **系统**：Flink CDC · Paimon · Kafka · Redis
+- **应用**：FastAPI · Chroma · LangGraph
 
----
-
-📫 **2025201502@aust.edu.cn**
-
-🎯 2027 年暑期实习 —— 软件工程 / 数据平台 / 大模型工程方向
+🎯 2027 暑期实习：程序分析 / 软件工程 / 数据平台
