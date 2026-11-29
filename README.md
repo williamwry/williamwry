@@ -21,6 +21,6 @@
 ## 🛠 技术栈
 - 程序分析：Python · C · Z3 · 图算法 · 覆盖率采集
 - 湖仓流处理：Flink CDC · Apache Paimon · Kafka · Redis
-- LLM 应用：FastAPI · Chroma · LangGraph
+- LLM 应用：FastAPI
 
 🎯 求职方向：2027 暑期实习｜程序分析、软件工程、数据平台
