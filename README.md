@@ -14,7 +14,7 @@
 
 | 项目 | 简介 |
 |---|---|
-| [codebase-rag](https://github.com/William-Practice/codebase-rag) | 技术文档检索 RAG：向量 / BM25 / hybrid 召回 + rerank 精排；60 题评测集，对照不同召回策略与候选池参数做消融，记录跨语言检索负收益等可复现结论 |
+| [docs-rag](https://github.com/William-Practice/docs-rag) | 技术文档检索 RAG：向量 / BM25 / hybrid 召回 + rerank 精排；60 题评测集，对照不同召回策略与候选池参数做消融，记录跨语言检索负收益等可复现结论 |
 | 出租车实时数仓 | Flink CDC → Paimon → WebSocket 可视化大屏（私有，可联系索取） |
 
 
