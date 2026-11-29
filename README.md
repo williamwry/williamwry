@@ -11,10 +11,12 @@
 > Code available upon request.
 
 ## 📦 工程原型
+
 | 项目 | 简介 |
 |---|---|
-| [codebase-rag](https://github.com/William-Practice/codebase-rag) | 代码语义检索，支持调用链定位；以 grep、ctags 作为基线做检索效果评估，是 PathKG 的前期原型探索 |
+| [codebase-rag](https://github.com/William-Practice/codebase-rag) | 技术文档检索 RAG：向量 / BM25 / hybrid 召回 + rerank 精排；60 题评测集，对照不同召回策略与候选池参数做消融，记录跨语言检索负收益等可复现结论 |
 | 出租车实时数仓 | Flink CDC → Paimon → WebSocket 可视化大屏（私有，可联系索取） |
+
 
 ## 🛠 技术栈
 - 程序分析：Python · C · Z3 · 图算法 · 覆盖率采集
