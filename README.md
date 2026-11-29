@@ -1,28 +1,24 @@
 # Hi there 👋
 
-计算机专业研究生（2028 届），方向是**软件分析与程序理解**——
-具体做函数调用路径分析与路径覆盖测试。
-工程侧做数据系统与大模型应用，作为研究工具与验证平台。
+计算机专业研究生（2028 届），研究方向：**软件分析与程序理解**
+主攻函数调用路径分析、不可行路径检测、路径覆盖测试；
+同时搭建流数据系统与代码RAG工具链，支撑研究方案的实验验证。
 
 ## 🔬 研究
-
-| 项目 | 状态 | 内容 |
+| 项目 | 状态 | 简介 |
 |---|---|---|
 | **PathKG** | 论文在审 | 知识图谱驱动的函数调用路径生成：可行性规则构建、待挖掘路径约简、最小调用边覆盖 |
+> Code available upon request.
 
-> 相关代码可应要求提供（code available upon request）。
-
-## 📦 工程
-
-| 项目 | 说明 |
+## 📦 工程原型
+| 项目 | 简介 |
 |---|---|
-| **codebase-rag** | 代码库语义检索：从函数名定位调用链，与 grep / ctags 对照评估召回与准确率 |
-| 实时数仓 | Flink CDC → Paimon → WebSocket 大屏（私有，可联系索取） |
+| [codebase-rag](https://github.com/William-Practice/codebase-rag) | 代码语义检索，支持调用链定位；以 grep、ctags 作为基线做检索效果评估，是 PathKG 的前期原型探索 |
+| 出租车实时数仓 | Flink CDC → Paimon → WebSocket 可视化大屏（私有，可联系索取） |
 
 ## 🛠 技术栈
+- 程序分析：Python · C · Z3 · 图算法 · 覆盖率采集
+- 湖仓流处理：Flink CDC · Apache Paimon · Kafka · Redis
+- LLM 应用：FastAPI · Chroma · LangGraph
 
-- **分析**：Python · C · Z3 · 图算法 · 覆盖率采集
-- **系统**：Flink CDC · Paimon · Kafka · Redis
-- **应用**：FastAPI · Chroma · LangGraph
-
-🎯 2027 暑期实习：程序分析 / 软件工程 / 数据平台
+🎯 求职方向：2027 暑期实习｜程序分析、软件工程、数据平台
