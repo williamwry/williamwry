@@ -1,19 +1,22 @@
 # Hi there 👋
 
-计算机专业研究生（2028 届），研究方向：**软件分析与程序理解**
-主攻函数调用路径分析、不可行路径检测、路径覆盖测试；
-同时搭建流数据系统与代码 RAG 工具链，支撑研究方案的实验验证。
+计算机专业研究生（2028 届）｜AI4SE：检索增强评测 · 遗留系统工程化
+
+主攻函数调用路径分析、不可行路径检测、路径覆盖测试，并搭建流数据系统与代码 RAG 工具链支撑实验验证。
+
+三个可复现公开项目：[docs-rag](https://github.com/William-Practice/docs-rag) · [taxi-realtime-warehouse](https://github.com/William-Practice/taxi-realtime-warehouse) · [StudentManagementSystem](https://github.com/William-Practice/StudentManagementSystem)
+
 
 **当前（2026-12）**：第二篇论文理论初稿写作中（ISOOA 路径覆盖测试数据生成）；docs-rag 检索评测已收口；PathKG 投稿在审。
 
-📮 联系：<2918485231@qq.com> ｜ [GitHub](https://github.com/William-Practice)
+📮 联系：[GitHub](https://github.com/William-Practice) ｜ 通过 Issue 或 PR
 
 
 ## 🔬 研究
 
 | 项目 | 状态 | 简介 |
 |---|---|---|
-| **PathKG** | 论文在审 | 知识图谱驱动的函数调用路径生成：可行性规则构建、待挖掘路径约简、最小调用边覆盖 |
+| **PathKG** | 论文在审 | 函数调用路径生成与可行性分析（方法细节待录用后公开） |
 
 > 代码在审稿期内暂不公开，录用后补链接。
 
