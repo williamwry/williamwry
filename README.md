@@ -4,12 +4,12 @@
 
 主攻函数调用路径分析、不可行路径检测、路径覆盖测试，并搭建流数据系统与代码 RAG 工具链支撑实验验证。
 
-三个可复现公开项目：[docs-rag](https://github.com/William-Practice/docs-rag) · [taxi-realtime-warehouse](https://github.com/William-Practice/taxi-realtime-warehouse) · [StudentManagementSystem](https://github.com/William-Practice/StudentManagementSystem)
+三个可复现公开项目：[docs-rag](https://github.com/williamwry/docs-rag) · [taxi-realtime-warehouse](https://github.com/williamwry/taxi-realtime-warehouse) · [StudentManagementSystem](https://github.com/williamwry/StudentManagementSystem)
 
 
 **当前（2026-12）**：第二篇论文理论初稿写作中（ISOOA 路径覆盖测试数据生成）；docs-rag 检索评测已收口；PathKG 投稿在审。
 
-📮 联系：[GitHub](https://github.com/William-Practice) ｜ 通过 Issue 或 PR
+📮 联系：[GitHub](https://github.com/williamwry) ｜ 通过 Issue 或 PR
 
 
 ## 🔬 研究
@@ -24,9 +24,9 @@
 
 | 项目 | 简介 |
 |---|---|
-| [docs-rag](https://github.com/William-Practice/docs-rag) | 技术文档检索 RAG：向量 / BM25 / hybrid 召回 + rerank 精排；60 题评测集，对照不同召回策略与候选池参数做消融，记录跨语言检索负收益等可复现结论 |
-| [taxi-realtime-warehouse](https://github.com/William-Practice/taxi-realtime-warehouse) | 出租车 GPS 实时数仓：Flink CDC → Paimon（ODS/DWD/DIM）→ 1 分钟事件时间窗口 → MySQL ADS → WebSocket 大屏；`docker compose up -d` 可复现，指标附实测脚本与原始 JSON |
-| [StudentManagementSystem](https://github.com/William-Practice/StudentManagementSystem) | 修复并工程化一个无法启动的遗留 Spring Boot 系统：schema 约束改造、365 条演示数据、21 项端到端自检、3 条单元测试 |
+| [docs-rag](https://github.com/williamwry/docs-rag) | 技术文档检索 RAG：向量 / BM25 / hybrid 召回 + rerank 精排；60 题评测集，对照不同召回策略与候选池参数做消融，记录跨语言检索负收益等可复现结论 |
+| [taxi-realtime-warehouse](https://github.com/williamwry/taxi-realtime-warehouse) | 出租车 GPS 实时数仓：Flink CDC → Paimon（ODS/DWD/DIM）→ 1 分钟事件时间窗口 → MySQL ADS → WebSocket 大屏；`docker compose up -d` 可复现，指标附实测脚本与原始 JSON |
+| [StudentManagementSystem](https://github.com/williamwry/StudentManagementSystem) | 修复并工程化一个无法启动的遗留 Spring Boot 系统：schema 约束改造、365 条演示数据、21 项端到端自检、3 条单元测试 |
 
 ## 🛠 技术栈
 
